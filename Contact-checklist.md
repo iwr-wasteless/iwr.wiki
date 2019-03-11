@@ -13,3 +13,10 @@
 * London City via https://www.cityoflondon.gov.uk/contact-us/Pages/default.aspx and https://cityoflondon-self.achieveservice.com/service/Contact_Us?id=1
 * LAC via https://www.lacity.org/submit-feedback
 
+## Startup Accelerators
+* Founder Institute (accepted as a finalist)
+* BlueChilli
+* FishBurners
+* Muru-D
+* BoostVC
+* 25fifteen via hello@25fifteen.com
