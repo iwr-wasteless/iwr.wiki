@@ -7,7 +7,7 @@ Find technology partners:
 * Volvo Trucks US
 
 ## Local councils
-Find clients:
+Find clients or at least garner interest:
 * City of Sydney via council@cityofsydney.nsw.gov.au
 * Canterbury Bankstown via council@cbcity.nsw.gov.au
 * City of New York, City of London and LACity via https://twitter.com/JamesCRay01/status/936994641303310337.
