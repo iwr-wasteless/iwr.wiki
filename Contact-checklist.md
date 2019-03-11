@@ -2,8 +2,14 @@
 * Heil via techsupport@doveresg.com
 * New Way via https://refusetrucks.scrantonmfg.com/contact-us/default
 * McNeilus via ecommerce@streetsmartparts.com
+* http://national-waste.com/
+* Volvo Trucks US
 
 ## Local councils
 * City of Sydney via council@cityofsydney.nsw.gov.au
 * Canterbury Bankstown via council@cbcity.nsw.gov.au
 * City of New York, City of London and LACity via https://twitter.com/JamesCRay01/status/936994641303310337.
+* NYC council via https://www1.nyc.gov webform
+* London City via https://www.cityoflondon.gov.uk/contact-us/Pages/default.aspx and https://cityoflondon-self.achieveservice.com/service/Contact_Us?id=1
+* LAC via https://www.lacity.org/submit-feedback
+
