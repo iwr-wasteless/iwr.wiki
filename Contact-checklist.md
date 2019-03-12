@@ -14,6 +14,7 @@ Find clients or at least garner interest or an MoU:
 * NYC council via https://www1.nyc.gov webform
 * London City via https://www.cityoflondon.gov.uk/contact-us/Pages/default.aspx and https://cityoflondon-self.achieveservice.com/service/Contact_Us?id=1
 * LAC via https://www.lacity.org/submit-feedback
+* Many councils via https://twitter.com/JamesCRay01/status/1105283296122961920
 
 ## Startup Accelerators
 * Founder Institute (accepted as a finalist)
