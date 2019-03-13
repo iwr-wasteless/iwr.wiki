@@ -1,11 +1,3 @@
-## Garbage truck manufacturers
-Find technology partners:
-* Heil via techsupport@doveresg.com
-* New Way via https://refusetrucks.scrantonmfg.com/contact-us/default
-* McNeilus via ecommerce@streetsmartparts.com
-* http://national-waste.com/
-* Volvo Trucks US
-
 ## Local councils
 Find clients or at least garner interest or an MoU:
 * City of Sydney via council@cityofsydney.nsw.gov.au
@@ -16,6 +8,14 @@ Find clients or at least garner interest or an MoU:
 * LAC via https://www.lacity.org/submit-feedback
 * Many councils via https://twitter.com/JamesCRay01/status/1105283296122961920
 * Bayside council via council@bayside.nsw.gov.au with ATTN to Waste Management Officer
+
+## Garbage truck manufacturers
+Find technology partners:
+* Heil via techsupport@doveresg.com
+* New Way via https://refusetrucks.scrantonmfg.com/contact-us/default
+* McNeilus via ecommerce@streetsmartparts.com
+* http://national-waste.com/
+* Volvo Trucks US
 
 ## Startup Accelerators
 * Founder Institute (accepted as a finalist)
