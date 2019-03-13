@@ -1,6 +1,5 @@
 ## Local councils
 Find clients or at least garner interest or an MoU:
-
 * City of Sydney via council@cityofsydney.nsw.gov.au
 * Canterbury Bankstown via council@cbcity.nsw.gov.au and later followed up with a call, was suggested to email, asked whom to email to, sent to cbsoperations@cleanaway.com.au and cc'ed council@cbcity.nsw.gov.au.
 * City of New York, City of London and LACity via https://twitter.com/JamesCRay01/status/936994641303310337.
@@ -8,11 +7,10 @@ Find clients or at least garner interest or an MoU:
 * London City via https://www.cityoflondon.gov.uk/contact-us/Pages/default.aspx and https://cityoflondon-self.achieveservice.com/service/Contact_Us?id=1
 * LAC via https://www.lacity.org/submit-feedback
 * Many councils via https://twitter.com/JamesCRay01/status/1105283296122961920
-
 * Bayside council via council@bayside.nsw.gov.au with ATTN to Waste Management Officer (called initially, said to email this way)
 * Georges River Council via mail@georgesriver.nsw.gov.au with ATTN to Waste Management Officer
 * council@innerwest.nsw.gov.au with ATTN to Waste Management Officer
-* 
+* council@randwick.nsw.gov.au with ATTN to Waste Management Officer
 
 Email pitch: 
 
