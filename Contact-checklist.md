@@ -15,6 +15,7 @@ Find clients or at least garner interest or an MoU:
 * London City via https://www.cityoflondon.gov.uk/contact-us/Pages/default.aspx and https://cityoflondon-self.achieveservice.com/service/Contact_Us?id=1
 * LAC via https://www.lacity.org/submit-feedback
 * Many councils via https://twitter.com/JamesCRay01/status/1105283296122961920
+* Bayside council via council@bayside.nsw.gov.au with ATTN to Waste Management Officer
 
 ## Startup Accelerators
 * Founder Institute (accepted as a finalist)
