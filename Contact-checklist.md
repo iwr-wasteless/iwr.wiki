@@ -10,7 +10,8 @@ Find clients or at least garner interest or an MoU:
 * Bayside council via council@bayside.nsw.gov.au with ATTN to Waste Management Officer (called initially, said to email this way)
 * Georges River Council via mail@georgesriver.nsw.gov.au with ATTN to Waste Management Officer
 * council@innerwest.nsw.gov.au with ATTN to Waste Management Officer
-* council@randwick.nsw.gov.au with ATTN to Waste Management Officer
+* council@randwick.nsw.gov.au with Subject: "ATTN to Waste Management Officer: Incentivizing waste reduction with weight machines"
+* Waverly Council via http://www.waverley.nsw.gov.au/top_link_pages/contact_us/request.
 
 Email pitch: 
 
