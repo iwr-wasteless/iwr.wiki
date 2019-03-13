@@ -1,5 +1,6 @@
 ## Local councils
 Find clients or at least garner interest or an MoU:
+
 * City of Sydney via council@cityofsydney.nsw.gov.au
 * Canterbury Bankstown via council@cbcity.nsw.gov.au and later followed up with a call, was suggested to email, asked whom to email to, sent to cbsoperations@cleanaway.com.au and cc'ed council@cbcity.nsw.gov.au.
 * City of New York, City of London and LACity via https://twitter.com/JamesCRay01/status/936994641303310337.
