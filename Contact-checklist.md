@@ -1,3 +1,5 @@
+See also activity on Twitter at https://twitter.com/IWRWasteLess.
+
 ## Local councils
 Email pitch:
 Subject: "ATTN to Waste Management Officer: Incentivizing waste reduction with weight machines"
