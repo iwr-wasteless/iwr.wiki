@@ -40,13 +40,13 @@ Find clients or at least garner interest or an MoU (found list via https://voomm
 * email@willoughby.nsw.gov.au as per email pitch
 * council@mosman.nsw.gov.au as per email pitch
 * service@lanecove.nsw.gov.au as per email pitch
-* council@huntershill.nsw.gov.au as per email pitch. Rejected as spam with x-status score -1.2, required 7.0. Sent via.
+* council@huntershill.nsw.gov.au as per email pitch. Rejection message included Diagnostic-Code: smtp; 452 4.3.1 Insufficient system resources (UsedDiskSpace[C:\Program Files\Microsoft\Exchange Server\V15\TransportRoles\data\Queue]).
 * council@blacktown.nsw.gov.au as per email pitch
 * council@blacktown.nsw.gov.au as per email pitch
 * council@penrith.city as per email pitch
 * council@bmcc.nsw.gov.au as per email pitch
 * mail@camden.nsw.gov.au as per email pitch
-* council@wollondilly.nsw.gov.au as per email pitch, appended "Here is a" to "Quote from the above page" in email pitch. Email bounced, marked as spam, x-status score -1.2, required 7.0.
+* council@wollondilly.nsw.gov.au as per email pitch, appended "Here is a" to "Quote from the above page" in email pitch. Email bounced, marked as spam, x-status score -1.2, required 7.0. NB: http://people.cs.pitt.edu/~jo2y/spam-filtering.html, not spam if less than the required threshold. <council@wollondilly.nsw.gov.au>: host mx2.bne.server-mail.com[203.147.156.194] said: 550 5.1.1 Relay denied for council@wollondilly.nsw.gov.au via 185.70.40.135 (in reply to RCPT TO command). Diagnostic-Code: smtp; 550 5.1.1 Relay denied for council@wollondilly.nsw.gov.au via 185.70.40.135
 * council@campbelltown.nsw.gov.au as per email pitch
 * kmc@kmc.nsw.gov.au as per email pitch
 * council@northernbeaches.nsw.gov.au as per email pitch, added "a" to "portable one could be used"
