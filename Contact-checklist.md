@@ -6,7 +6,7 @@ Subject: "ATTN to Waste Management Officer: Incentivizing waste reduction with w
 
 > Hi,
 
-> I have a startup idea that you may be interested in trialing. Please have a look at https://github.com/jamesray1/iwr for more information, and let me know if you would be interested in trialing this idea, or if not, why.
+> I have a startup idea that you may be interested in trialing. Please have a look at https://iwr-wasteless.github.io/iwr/ for more information, and let me know if you would be interested in trialing this idea, or if not, why.
 
 > Here is a quote from the above page:
 
