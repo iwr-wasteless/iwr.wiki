@@ -40,7 +40,7 @@ Find clients or at least garner interest or an MoU (found list via https://voomm
 * email@willoughby.nsw.gov.au as per email pitch
 * council@mosman.nsw.gov.au as per email pitch
 * service@lanecove.nsw.gov.au as per email pitch
-* council@huntershill.nsw.gov.au as per email pitch
+* council@huntershill.nsw.gov.au as per email pitch. Rejected as spam with x-status score -1.2, required 7.0. Sent via.
 * council@blacktown.nsw.gov.au as per email pitch
 * council@blacktown.nsw.gov.au as per email pitch
 * council@penrith.city as per email pitch
