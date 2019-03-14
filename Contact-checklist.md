@@ -15,7 +15,7 @@ Subject: "ATTN to Waste Management Officer: Incentivizing waste reduction with w
 
 Find clients or at least garner interest or an MoU (found list via https://voommaps.com/council-maps/map-of-sydney-council-areas-with-2016-amalgamations/):
 * City of Sydney via council@cityofsydney.nsw.gov.au
-* Canterbury Bankstown via council@cbcity.nsw.gov.au and later followed up with a call, was suggested to email, asked whom to email to, sent to cbsoperations@cleanaway.com.au and cc'ed council@cbcity.nsw.gov.au.
+* Canterbury Bankstown via council@cbcity.nsw.gov.au and later followed up with a call, was suggested to email, asked whom to email to, sent to cbsoperations@cleanaway.com.au and cc'ed council@cbcity.nsw.gov.au. Couldn't be delivered to cbs... Diagnostic-Code: smtp; 550-Invalid recipient <cbsoperations@cleanaway.com.au> 550 (#5.1.1). Asked council@cbcity.nsw.gov.au to forward to cbsoperations@cleanaway.com.au.
 * City of New York, City of London and LACity via https://twitter.com/JamesCRay01/status/936994641303310337.
 * NYC council via https://www1.nyc.gov webform
 * London City via https://www.cityoflondon.gov.uk/contact-us/Pages/default.aspx and https://cityoflondon-self.achieveservice.com/service/Contact_Us?id=1
