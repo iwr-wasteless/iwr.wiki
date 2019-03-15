@@ -47,7 +47,9 @@ Find clients or at least garner interest or an MoU (found list via https://voomm
 * council@bmcc.nsw.gov.au as per email pitch
 * mail@camden.nsw.gov.au as per email pitch
 * council@wollondilly.nsw.gov.au as per email pitch, appended "Here is a" to "Quote from the above page" in email pitch. Email bounced, marked as spam, x-status score -1.2, required 7.0. NB: http://people.cs.pitt.edu/~jo2y/spam-filtering.html, not spam if less than the required threshold. <council@wollondilly.nsw.gov.au>: host mx2.bne.server-mail.com[203.147.156.194] said: 550 5.1.1 Relay denied for council@wollondilly.nsw.gov.au via 185.70.40.135 (in reply to RCPT TO command). Diagnostic-Code: smtp; 550 5.1.1 Relay denied for council@wollondilly.nsw.gov.au via 185.70.40.135
-* council@campbelltown.nsw.gov.au as per email pitch
+* council@campbelltown.nsw.gov.au as per email pitch. Response: "Thank you for your email regarding the use of bin weighing equipment as a basis for user-pays waste collection services.
+Council is currently mid-term in its current collection contract and will not be trailing [sic] equipment of this nature. 
+The principles of pay-by-weight as an incentive to reduce waste to landfill are very complex and Council would require at a minimum, a full scale community consultation program to be undertaken to gauge community reaction before any such initiative could be considered.  Technology reliability, fraud and illegal dumping issues also need to be considered."
 * kmc@kmc.nsw.gov.au as per email pitch
 * council@northernbeaches.nsw.gov.au as per email pitch, added "a" to "portable one could be used"
 * hsc@hornsby.nsw.gov.au as per email pitch
