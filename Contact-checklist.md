@@ -52,6 +52,7 @@ Council is currently mid-term in its current collection contract and will not be
 The principles of pay-by-weight as an incentive to reduce waste to landfill are very complex and Council would require at a minimum, a full scale community consultation program to be undertaken to gauge community reaction before any such initiative could be considered.  Technology reliability, fraud and illegal dumping issues also need to be considered."
 * kmc@kmc.nsw.gov.au as per email pitch
 * council@northernbeaches.nsw.gov.au as per email pitch, added "a" to "portable one could be used"
+"We are aware of this type of technology.  Any incorporation of technology would have to go through our waste contractor, URM (United Resource Management)."
 * hsc@hornsby.nsw.gov.au as per email pitch
 * ask@centralcoast.nsw.gov.au as per email pitch
 * council@hawkesbury.nsw.gov.au as per email pitch
